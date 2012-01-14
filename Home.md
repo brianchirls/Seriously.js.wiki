@@ -1,1 +1,1 @@
-Welcome to the Seriously.js wiki!
+[[Frequently Asked Questions]]
