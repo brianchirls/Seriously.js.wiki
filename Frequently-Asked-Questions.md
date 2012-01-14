@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## What formats should I encode my videos in?
+## In which formats should I encode my videos?
 
 Under normal circumstances you can get video working in all browsers by serving videos in webm, mp4, and OGG/Theora with a Flash fallback. But, as of now, only Chrome and Firefox support WebGL, so for Seriously.js, only webm is necessary. In the near future, Safari will likely support WebGL, so you may want to serve your videos as mp4/h.264 as well.
 
