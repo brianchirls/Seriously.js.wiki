@@ -1,11 +1,11 @@
 # Seriously.js API Reference
 
 ## Core Classes
-Seriously
-Source
-Effect
-Target
+- Seriously
+- Source
+- Effect
+- Target
 
 ## Effect Plugin Creation
-FrameBuffer
-ShaderProgram
+- FrameBuffer
+- ShaderProgram
