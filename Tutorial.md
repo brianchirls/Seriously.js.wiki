@@ -161,7 +161,7 @@ some adjustment. So most effects have one or more parameters that can be
 modified to tweak the results, just as the effects in Final Cut Pro
 or After Effects do. Later on, we'll explore how to animate these values.
 
-Each plugin should (eventually) have documentation about the parameters
+Each plugin should (eventually) have [[documentation|Home#wiki-plugins]] about the parameters
 you can adjust. The vignette effect has only one parameter, `amount`,
 which is by default set to 1.
 
