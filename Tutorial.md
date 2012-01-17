@@ -1,7 +1,5 @@
 # Seriously.js Tutorial
 
-## Setting up a web page
-
 ## Loading Seriously.js scripts
 
 The first step to use Seriously.js is to load up the necessary scripts.
