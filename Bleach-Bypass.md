@@ -1,4 +1,4 @@
-# Bleach Bypass
+## [seriously.bleach-bypass.js](https://github.com/brianchirls/Seriously.js/blob/master/effects/seriously.bleach-bypass.js)
 
 [Bleach Bypass](http://en.wikipedia.org/wiki/Bleach_bypass) is an optical film color effect that results in reduced saturation and increased contrast. Think *Minority Report*, *Traffic* and *Saving Private Ryan*.
 
