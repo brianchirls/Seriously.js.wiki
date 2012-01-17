@@ -125,7 +125,6 @@ script should look like this:
 	seriously = new Seriously();
 	colorbars = seriously.source('#colorbars');
 	target = seriously.target('#canvas');
-
 	vignette = seriously.effect('vignette');
 	
 	// connect all our nodes in the right order
@@ -135,3 +134,22 @@ script should look like this:
 
 Reload the page, and you should see the color bars with the vignetting,
 a darkening around the edges.
+
+### A Shortcut
+
+To make life easier for everyone, Seriously goes out of its way to
+validate any parameter inputs it receives. Seriously.js knows that
+`vignette.source` needs to be an image output, either from a source node
+or an effect node. So if we give it another kind of input that points
+to an image (or video or canvas) element, it will go ahead and create
+the source node for us.
+
+We can skip creating the `colorbars` node and just write the following:
+
+	vignette.source = '#colorbars';	
+
+There are some advanced features we can use by accessing the actual
+source node access. So if we need that later on, we can always retreive
+it by accessing `vignette.source`, which will now point to the actual
+source object.
+
