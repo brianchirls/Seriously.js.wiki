@@ -38,6 +38,17 @@ Wraps an input source in a Source node object that can be connected to the netwo
 ### Returns:
 A new [[Source]] object
 
+If `source` is called twice with the same object, the second call will return a reference to the first object created.
+
+    var video, seriously, source1, source2;
+    
+    seriously = Seriously();
+    video = document.getElementById('video');
+    source1 = seriously.source(video);
+    source2 = seriously.source('#video');
+    
+    source1 === source2; // true!
+
 ## effects (static)
 
 ## plugin (static)
