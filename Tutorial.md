@@ -209,7 +209,7 @@ add a label that indicates what the slider slides.
 Unfortunately, Firefox does not yet support range inputs. But we can fix
 this easily with [html5slider](https://github.com/fryn/html5slider), which
 will make them for you. Just [get this script](https://github.com/fryn/html5slider)
-from the GitHub repo (and it's packaged with Seriously.js), place it on
+from the GitHub repo (it's also packaged with Seriously.js), place it on
 your web server, and add it to the web page like this:
 
 	<script src="html5slider.js"></script>
