@@ -224,3 +224,5 @@ good to go.
 You can also set it by pointing directly to the DOM object.
 
 	vignette.amount = document.getElementById('vignette-range'); //same thing
+
+Now reload the page and see what happens when you adjust the slider.
