@@ -3,8 +3,9 @@ Seriously.js is a real-time, node-based video compositor for the web. Inspired b
 
 ## Core Documentation
 - [[Tutorial]]
-- [[API Reference]]
+- [[Tips & Tricks]]
 - [[Frequently Asked Questions]]
+- [[API Reference]]
 
 ## Packaged Effect Plugins<a name="plugins"/>
 - [[Bleach Bypass]]
