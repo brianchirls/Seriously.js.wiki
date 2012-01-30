@@ -1,3 +1,5 @@
+This article offers guidelines on how to best take advantage of the underlying architecture of Seriously.js. If you haven't already, it is recommended that you start with the [[Tutorial]] for an understanding of how Seriously works.
+
 ## Detect compatibility and fail gracefully<a name="incompatible"/>
 
 Unfortunately, WebGL is not yet available everywhere, so some users aren't going to be able to view content created with Seriously.js. (See the "Requirements" section of the [Seriously.js README](https://github.com/brianchirls/Seriously.js/blob/master/README.md) for more information.) To provide the best experience for all your users, it's a good idea to make sure your site fails gracefully when the technical requirements are not met. Rather than allowing your script to break, hide any broken content and display a helpful support message offering guidance on how to address the problem. Many demos and tutorials will skip this step for the sake of brevity, but it's important for any complete, publicly available site.
