@@ -3,7 +3,7 @@ Seriously.js is a real-time, node-based video compositor for the web. Inspired b
 
 ## Core Documentation
 - [[Tutorial]]
-- [[Tips & Tricks]]
+- [[Tips & Tricks for Building Compositions with Seriously.js]]
 - [[Frequently Asked Questions]]
 - [[API Reference]]
 
