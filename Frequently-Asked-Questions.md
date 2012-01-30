@@ -32,3 +32,13 @@ You also have to decide how big to make the target canvas, which will affect how
 You can also scale the canvas separately using CSS. Most sites using WebGL will render at a lower frame size than the actual window and then use CSS to scale to full screen.
 
 Video encoding remains a dark and mysterious art. You'll have to experiment with both the pixel dimensions and the data rate to balance image quality against download time and frame rate.
+
+## Does this have anything to do with Node.js?
+Short answer: No.
+
+Long answer: [Node.js](http://nodejs.org/) is a platform for building network applications. Seriously.js is a [node-based compositor](http://en.wikipedia.org/wiki/Digital_compositing#Node-based_and_layer-based_compositing). The use of the word "node" is a coincidence.
+
+As Node.js typically runs on a server, Seriously.js runs "client-side" and requires a browser, so they don't work together. However, there is a [WebGL module for Node.js](http://brianmckenna.org/blog/nodejs_webgl), so it may be worth looking into adapting Seriously.js to run server-side in the future.
+
+## Seriously?
+Seriously.
