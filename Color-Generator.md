@@ -4,7 +4,7 @@ Generates a solid color that fills the whole image.
 
 ## Parameters
 - `color` (color) - screen color. i.e., the color to remove
-  - default: rgb(0, 0, 0, 1) (i.e. black)
+  - default: rgba(0, 0, 0, 1) (i.e. black)
 
 ## Credits and License
 By Brian Chirls
