@@ -14,10 +14,10 @@ In most cases, there are a few reasons why Seriously.js might not work:
 
 Seriously.js provides the `incompatible` method to help you determine whether the environment supports it and, if not, which support message to use. It can be used statically, as in the following simple example:
 
-  if (Seriously.incompatible()) {
-    console.log('Seriously is not supported');
-    //hide content, display alternate content or error message
-  }
+    if (Seriously.incompatible()) {
+      console.log('Seriously is not supported');
+      //hide content, display alternate content or error message
+    }
 
 If Seriously is supported, `.incompatible()` returns false. Otherwise, it returns a string that indicates the probable cause of failure.
 
