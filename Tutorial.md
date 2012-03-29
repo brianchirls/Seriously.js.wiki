@@ -204,7 +204,7 @@ elements also have a `step` value, which defaults to 1, so we'll set that
 to something very small to make it slide smoothly. You may wish to also
 add a label that indicates what the slider slides.
 
-	<input type="range" id="vignette-range" min="0" max="20" step="0.0001"/>
+	<input type="range" id="vignette-range" min="0" max="20" step="0.0001" value="1"/>
 
 Unfortunately, Firefox does not yet support range inputs. But we can fix
 this easily with [html5slider](https://github.com/fryn/html5slider), which
