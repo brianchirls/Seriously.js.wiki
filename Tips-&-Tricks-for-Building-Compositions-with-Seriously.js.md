@@ -8,7 +8,7 @@ In most cases, there are a few reasons why Seriously.js might not work:
 
 1. Your site is being viewed in an old browser that doesn't support the `<canvas>` element. This applies only to very old browsers, such as Internet Explorer before version 9.
 
-2. The browser doesn't support WebGL. This applies to Internet Explorer, Safari, Opera and most mobile browsers.
+2. The browser doesn't support WebGL. This applies to Internet Explorer and most mobile browsers.
 
 3. The browser supports WebGL, but it is run on a system with old graphics hardware or old video drivers that don't sufficiently support the underlying OpenGL technology.
 
