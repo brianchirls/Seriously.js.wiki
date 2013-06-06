@@ -2,11 +2,15 @@
 
 A `Seriously` object stores and manages a network of nodes to be used in a composition and is used to create new nodes. Create an instance by calling the constructor with or without new. As of now, there are no arguments.
 
+```javascript
     var seriously = new Seriously();
+```
 
 or...
 
+```javascript
     var seriously = Seriously();
+```
 
 ## effect(`hook`)
 
@@ -40,6 +44,7 @@ A new [[Source]] object
 
 If `source` is called twice with the same object, the second call will return a reference to the first object created.
 
+```javascript
     var video, seriously, source1, source2;
     
     seriously = Seriously();
@@ -48,6 +53,7 @@ If `source` is called twice with the same object, the second call will return a 
     source2 = seriously.source('#video');
     
     source1 === source2; // true!
+```
 
 ## effects (static)
 
