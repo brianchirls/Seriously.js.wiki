@@ -25,6 +25,7 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 * Prioritize speed for code that runs in render loops, but prioritize readability, simplicity and usability for everything else.
 * Publicly accessible methods should be simple to use and forgiving of mistakes whenever possible. Assume they're being used by inexperienced programmers.
 * Private or protected code may assume more advanced users, to prioritize speed and power.
+* Minimize impact on the global environment. No unnecessary global variables, and shim when but don't polyfill.
 * All plugins must support either AMD or global declarations (see [UMD](https://github.com/umdjs/umd/blob/master/returnExportsGlobal.js)). Examples may use AMD, but it's not required.
 * Check all Javascript code with jshint or jslint, but use your brain. The following options are recommended:
 `    devel: true, bitwise: true, browser: true, white: true, nomen: true, plusplus: true, maxerr: 50, indent: 4, todo: true`
