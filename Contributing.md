@@ -5,6 +5,7 @@ Contributions are welcome, whether new core features, effects, bug fixes or exam
 * Create a separate branch for each patch or feature
 * Any modifications to the core script must pass unit tests. Whenever possible, especially for new features, please add a test.
 * New features or effects should have an example.
+* Any copied assets (e.g. images, shaders or code) should have the appropriate license and credit allowing for their use in this repository.
 * When refactoring existing code, make sure all relevant examples still work or are updated to work.
 * If a patch is relevant to a [GitHub issue](https://github.com/brianchirls/Seriously.js/issues?state=open), please reference the issue number with a hash in the commit message.
 * All Javascript code should follow the style guide below
