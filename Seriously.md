@@ -14,12 +14,13 @@ or...
 
 ## Methods
 
-### effect(`hook`)
+### effect(`hook`, `options`)
 
 Create a new effect node
 
 #### Parameters:
 - `hook` (string): identifier of type of effect to create. Throws error if effect is not found.
+- `options` (object): Additional fields to be passed to effect plugin. (optional)
 
 #### Returns:
 
