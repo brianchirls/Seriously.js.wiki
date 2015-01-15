@@ -57,6 +57,42 @@ If `source` is called twice with the same object, the second call will return a 
     source1 === source2; // true!
 ```
 
+### transform
+
+### target
+
+### aliases
+
+### removeAlias
+
+### defaults
+
+### go
+
+### stop
+
+### render
+
+### destroy
+
+### isDestroyed
+
+### incompatible
+
+### isNode
+
+### isSource
+
+### isEffect
+
+### isTransform
+
+### isTarget
+
+## Properties
+
+### id
+
 ## Utilities
 
 The following functions and objects are properties of the global `Seriously` object.
