@@ -12,22 +12,24 @@ or...
     var seriously = Seriously();
 ```
 
-## effect(`hook`)
+## Methods
+
+### effect(`hook`)
 
 Create a new effect node
 
-### Parameters:
+#### Parameters:
 - `hook` (string): identifier of type of effect to create. Throws error if effect is not found.
 
-### Returns:
+#### Returns:
 
 A new [[Effect]] object
 
-## source(`source`, `options`)
+### source(`source`, `options`)
 
 Wraps an input source in a Source node object that can be connected to the network.
 
-### Parameters:
+#### Parameters:
 
 - `source`: Identifies the object to be used as input source. Any of the following types:
   - DOMElement: `<canvas>`, `<img>` or `<video>` DOM element
@@ -39,7 +41,7 @@ Wraps an input source in a Source node object that can be connected to the netwo
   - height: height of source image in pixels.
   - flip: boolean value specifying whether image should be flipped vertically. default is false Throws an error if source parameter is missing or of unknown type.
 
-### Returns:
+#### Returns:
 A new [[Source]] object
 
 If `source` is called twice with the same object, the second call will return a reference to the first object created.
@@ -55,8 +57,8 @@ If `source` is called twice with the same object, the second call will return a 
     source1 === source2; // true!
 ```
 
-## effects (static)
+### effects (static)
 
-## plugin (static)
+### plugin (static)
 
-## removePlugin (static)
+### removePlugin (static)
