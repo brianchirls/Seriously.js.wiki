@@ -57,8 +57,33 @@ If `source` is called twice with the same object, the second call will return a 
     source1 === source2; // true!
 ```
 
-### effects (static)
+## Utilities
 
-### plugin (static)
+The following functions and objects are properties of the global `Seriously` object.
 
-### removePlugin (static)
+### incompatible
+
+### plugin
+
+### removePlugin
+
+### source
+
+### removeSource
+
+### transform
+
+### removeTransform
+
+### target
+
+### removeTarget
+
+### inputValidators
+
+### effects
+
+### logger
+
+### util
+
