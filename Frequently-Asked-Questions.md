@@ -9,9 +9,11 @@ Any videos that you'd like to incorporate into a Seriously.js comoposition are b
 
 ## In which formats should I encode my videos?<a name="formats"/>
 
-Under normal circumstances you can get video working in all browsers by serving videos in webm, mp4, and OGG/Theora with a Flash fallback. But, as of now, only Chrome and Firefox support WebGL, so for Seriously.js, only webm is necessary. In the near future, Safari will likely support WebGL, so you may want to serve your videos as mp4/h.264 as well.
+As of now, all major browsers support both WebGL and mp4/h.264 video, but support for mp4 in Firefox is very new and may not be available on all platforms. So it's a good idea to also serve a WebM version of your videos, using either VP8 or VP9, or both. VP9 is higher quality than VP8 and is supported in recent versions of Firefox and Chrome.
 
 You can convert your video files easily using [Miro Video Converter](http://www.mirovideoconverter.com/) or, if you're more advanced, [ffmpeg](http://www.ffmpeg.org/).
+
+Note that support for video textures in WebGL in Internet Explorer and Safari is broken and requires a workaround that is very slow, so expect compromised performance on those browsers, especially on mobile devices.
 
 ## How big should I make my videos?<a name="video-size"/>
 
