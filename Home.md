@@ -10,7 +10,25 @@ Seriously.js is a real-time, node-based video compositor for the web. Inspired b
 ## Contributing
 Please follow the [Contributing Guidelines](https://github.com/brianchirls/Seriously.js/wiki/Contributing)
 
-## Packaged Effect Plugins<a name="plugins"/>
+## Node Types<a name="plugins"/>
+
+### Sources
+- Image
+- Canvas
+- Video
+- Camera
+- Pixel Array
+- Image Data
+- Depth Image
+- three.js Render Target
+- WebGLTexture
+
+### Targets
+- Canvas (WebGL)
+- three.js Render Target
+- WebGLFramebuffer
+
+### Effects
 - [[Accumulator]]
 - [[Ascii Text]]
 - [[Bleach Bypass]]
@@ -62,3 +80,9 @@ Please follow the [Contributing Guidelines](https://github.com/brianchirls/Serio
 - [[Vibrance]]
 - [[Vignette]]
 - [[White Balance]]
+
+### Transforms
+- 2D
+- Flip
+- Reformat
+- Camera Shake
