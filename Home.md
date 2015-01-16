@@ -7,9 +7,6 @@ Seriously.js is a real-time, node-based video compositor for the web. Inspired b
 - [[Frequently Asked Questions]]
 - [[API Reference]]
 
-## Contributing
-Please follow the [Contributing Guidelines](https://github.com/brianchirls/Seriously.js/wiki/Contributing)
-
 ## Node Types<a name="plugins"/>
 
 ### Sources
@@ -86,3 +83,6 @@ Please follow the [Contributing Guidelines](https://github.com/brianchirls/Serio
 - Flip
 - Reformat
 - Camera Shake
+
+## Contributing
+Contributions are welcome and appreciated. Please follow the [Contributing Guidelines](https://github.com/brianchirls/Seriously.js/wiki/Contributing)
