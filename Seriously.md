@@ -10,7 +10,7 @@ A `Seriously` object stores and manages a network of nodes to be used in a compo
 - `options` (object): An object containing additional option fields. (optional)
   - `defaults`: An object containing default values for each type of node. Each node created in this composition will use the default input parameter values given in this object.
 
-#### Examples:
+#### Example:
 
 Create a composition. Most of the time, options will be unnecessary.
 
@@ -66,6 +66,8 @@ A new [[Source]] object
 
 If `source` is called twice with the same object, the second call will return a reference to the first object created.
 
+#### Example:
+
 ```javascript
     var video, seriously, source1, source2;
     
@@ -95,9 +97,68 @@ Accessing the camera directly as a source node is easy. The type string "camera"
     });
 ```
 
-### transform
+### transform (`type`, `options`)
 
-### target
+Transform nodes are similar to effect nodes. They are much more efficient, but they are limited to affecting the position, scale and orientation and can only accept a single input.
+
+#### Parameters:
+
+- `type` (string): identifier of type of transform node to create. Throws error if plugin is not found.
+- `options` (object): Additional fields to be passed to transform plugin. (optional)
+
+#### Returns:
+A new [[Transform]] object
+
+#### Example:
+
+```javascript
+    var seriously, shrink, flip;
+
+    seriously = Seriously();
+
+    flip = seriously.transform('flip');
+    flip.direction = 'vertical';
+    flip.source = '#video'; // implicitly create a hidden source node
+
+    shrink = seriously.transform('2d');
+    shrink.scale(0.5);
+    shrink.source = flip;
+```
+
+### target(`type`, `target`, `options`)
+
+Wraps an target object in a `Target` node object that can be connected to the network. The target is usually a `<canvas>` element where the resulting image will be rendered.
+
+#### Parameters:
+
+- `type` (string): identifier of type of source to create. Throws error if effect is not found. (optional)
+- `target`: Identifies the object to be used as input source. Any of the following types:
+  - DOMElement: `<canvas>` element
+  - string: CSS query string pointing to a `<canvas>` DOM element.
+  - other target object types may be available if a target plugin is installed (e.g. a Three.js render target)
+- `options` (object): Additional fields to be passed to target plugin. (optional)
+
+Each parameter may be optional, depending on the form of the call and the type of source. One or both of `type` and `target` must be provided. If the source type can be inferred by the `source` object provided, specifying the type is unnecessary. As of now all the included target types require a `target` object and do not require the `type` string.
+
+#### Returns:
+A new [[Target]] object
+
+If `target` is called twice with the same object, the second call will return a reference to the first object created.
+
+#### Example:
+
+```javascript
+    var canvas, seriously, target1, target2;
+    
+    seriously = Seriously();
+    canvas = document.getElementById('canvas');
+
+    // creating a target node without the need to specify type
+    target1 = seriously.source(canvas);
+    target2 = seriously.source('#canvas');
+    
+    target1 === target2; // true!
+```
 
 ### aliases
 
