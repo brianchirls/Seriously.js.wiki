@@ -166,8 +166,14 @@ If `target` is called twice with the same object, the second call will return a 
 
 ### defaults
 
-### go
+### go(`preCb`, `postCb`)
+ Tells Seriously to keep rendering everything in our node network.
+#### Parameters:
 
+- `preCb(now)` (function): function that is called before the browser renders your node. It's called right in the beginnig of `renderDaemon` function. (optional)
+  - now (Number): current time in mills
+- `postCb(now)`(function): function that is called after the browser renders your node. It's called right in the end of `renderDaemon` function. (optional)
+  - now (Number): current time in mills
 ### stop
 
 ### render
