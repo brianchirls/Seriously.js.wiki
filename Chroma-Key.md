@@ -5,7 +5,7 @@
 ## Parameters
 - `source` (image) - image to be processed
 - `screen` (color) - screen color. i.e., the color to remove
-  - default: Red 66/255 Green 195/255 Blue 31
+  - default: Red 66/255 Green 195/255 Blue 31/255
 - `weight` (number) - how much of the screen color to remove from semi-transparent pixels
   - min: 0
   - max: 1
